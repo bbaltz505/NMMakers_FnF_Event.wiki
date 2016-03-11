@@ -19,10 +19,10 @@ CREATING OPPORTUNITIES, WITH INTEL ARDUINO 101
 * Intel Employees will lead their groups (3 people per group, 8 years old and up)
 * PDCA, Improve and offer activity again reaching more employees, families and friends  
 
-MEASURING PILOT SUCCESS
+MEASURING PILOT SUCCESS  
 Intel Employees and their families want to learn more about Intel products and there is a strong interest to build ‘things’ with Intel products. When Intel employees learn how to be ‘makers’ they will want to then expand their knowledge and teach others in the community.  
 
-A WORLD OF NEW EXPERIENCES
+A WORLD OF NEW EXPERIENCES  
 Intel Employees can join the NM Maker Group and get involved in Intel Outreach and Community events:
 * Racing Games at the BYCTW Day and at the ABQ Mini Maker Faire; compete for prizes! 
 * Designing a technical sport for the OR Urban Sports event in June; win prizes!
